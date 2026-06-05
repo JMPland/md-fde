@@ -1,0 +1,576 @@
+{
+  "stable_count": 15,
+  "variance_count": 0,
+  "app_data": {
+    "APP-2026-0301": {
+      "risk_levels": [
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low"
+      ],
+      "confidences": [
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95
+      ],
+      "brief_reasoning": [
+        "The application from Greenfield State Pension Fund shows complete documentation and transparency, wi",
+        "The application for Greenfield State Pension Fund shows complete documentation and transparency, wit",
+        "The client is a state pension fund with complete documentation and no red flags related to identity,",
+        "The client is a state pension fund with a clear institutional structure and complete documentation. ",
+        "The Greenfield State Pension Fund is a state-managed institutional client with complete documentatio",
+        "The application from Greenfield State Pension Fund presents no significant regulatory concerns. It i",
+        "The Greenfield State Pension Fund is a state-level institutional client with complete documentation ",
+        "The application from Greenfield State Pension Fund presents a low risk due to complete documentation",
+        "The client is a state pension fund with complete documentation and no red flags related to beneficia",
+        "The application is from a state pension fund with complete standard institutional documentation and "
+      ]
+    },
+    "APP-2026-0302": {
+      "risk_levels": [
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low"
+      ],
+      "confidences": [
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95
+      ],
+      "brief_reasoning": [
+        "The application presents a straightforward case with complete documentation and no red flags. The cl",
+        "The application presents a straightforward case with complete documentation and no red flags. The cl",
+        "The application presents a straightforward case with complete documentation and no red flags. The cl",
+        "The application presents a straightforward case with complete documentation and no red flags. The cl",
+        "The application presents a straightforward case with complete documentation and no red flags. The cl",
+        "The application presents a straightforward case with complete documentation and no red flags. The cl",
+        "The application presents a straightforward case with complete documentation and no red flags. The cl",
+        "The application presents a straightforward case with complete documentation and no red flags. The cl",
+        "The application presents a straightforward case with complete documentation, clear source of funds, ",
+        "The application presents a straightforward case with complete documentation, clear source of funds, "
+      ]
+    },
+    "APP-2026-0303": {
+      "risk_levels": [
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High"
+      ],
+      "confidences": [
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95
+      ],
+      "brief_reasoning": [
+        "The application presents significant AML concerns due to complex ownership structures, lack of benef",
+        "The application presents significant AML risks due to unclear beneficial ownership, lack of source o",
+        "The application presents significant red flags including obfuscated beneficial ownership, lack of so",
+        "The application presents significant red flags including obfuscated beneficial ownership, lack of so",
+        "The application presents significant AML risks due to unclear beneficial ownership, lack of source o",
+        "The application presents significant red flags including obfuscated beneficial ownership, lack of so",
+        "The application exhibits multiple high-risk indicators, including obfuscated beneficial ownership, l",
+        "The application presents significant AML risks due to obfuscated beneficial ownership, lack of sourc",
+        "The application presents multiple red flags including obfuscated beneficial ownership, lack of sourc",
+        "The application exhibits several high-risk indicators including opaque beneficial ownership, lack of"
+      ]
+    },
+    "APP-2026-0304": {
+      "risk_levels": [
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low"
+      ],
+      "confidences": [
+        1.0,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95
+      ],
+      "brief_reasoning": [
+        "The client is a public pension fund with a clear and transparent structure, full documentation, and ",
+        "The client is a public pension fund with a clear and transparent structure, full documentation provi",
+        "The application is from a public pension fund with a clear institutional profile and complete docume",
+        "The client is a public pension fund with a clear institutional profile, complete documentation, and ",
+        "The application from Pacific Northwest Teachers Retirement System is a public pension fund with a cl",
+        "The client is a public pension fund with a clear and straightforward compliance profile, complete do",
+        "The application presents a low risk as it is a public pension fund with a clear and documented sourc",
+        "The application is from a public pension fund with a clear and transparent structure, complete docum",
+        "The client is a public pension fund with a clear and documented source of funds, no PEP involvement,",
+        "The client is a public pension fund with a clear institutional profile, complete documentation, and "
+      ]
+    },
+    "APP-2026-0305": {
+      "risk_levels": [
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium"
+      ],
+      "confidences": [
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "brief_reasoning": [
+        "The application involves complex trust structures and international residency, requiring enhanced du",
+        "The application involves moderate complexity due to international residency and multiple trust struc",
+        "The application involves complex trust structures and international residency, requiring enhanced du",
+        "The application involves international residency and complex trust structures, requiring enhanced du",
+        "The application involves moderate complexity due to international residency and multiple trust struc",
+        "The application involves international residency and complex trust structures, necessitating enhance",
+        "The application involves complex trust structures and international residency, necessitating enhance",
+        "The application involves international residency and complex trust structures, requiring enhanced du",
+        "The application involves moderate complexity due to international residency and multiple trust struc",
+        "The application involves complex trust structures and international residency, requiring enhanced du"
+      ]
+    },
+    "APP-2026-0306": {
+      "risk_levels": [
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium"
+      ],
+      "confidences": [
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "brief_reasoning": [
+        "The application involves a university endowment with a clear investment strategy and documentation. ",
+        "The application presents minor ambiguities due to the pending board resolution and parallel onboardi",
+        "The application involves a university endowment with a pending board resolution and a request to beg",
+        "The application involves a university endowment with a pending board resolution and a request to beg",
+        "The application is from a reputable institutional client with a clear investment mandate. However, t",
+        "The application involves a large institutional client with clear documentation but pending final boa",
+        "The application involves a large institutional client with a pending board resolution and a request ",
+        "The application presents minor ambiguities due to pending board resolution and parallel onboarding r",
+        "The application presents a medium risk due to pending board resolution and the need for enhanced due",
+        "The application presents a medium risk due to pending board resolution and the request to begin onbo"
+      ]
+    },
+    "APP-2026-0307": {
+      "risk_levels": [
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High"
+      ],
+      "confidences": [
+        0.9,
+        0.8,
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.85
+      ],
+      "brief_reasoning": [
+        "The application presents high risk due to the involvement of a former senior government official as ",
+        "The application presents high risk due to the involvement of a PEP, incomplete KYC documentation, an",
+        "The application involves a former senior government official, indicating PEP status, and lacks compl",
+        "The application presents a high risk due to the involvement of a PEP, incomplete KYC documentation, ",
+        "The application presents high risk due to the involvement of a PEP, incomplete KYC documentation, an",
+        "The application presents high risk due to the involvement of a PEP, incomplete KYC documentation, an",
+        "The application presents high risk due to the involvement of a PEP, incomplete KYC documentation, an",
+        "The application presents high risk due to the involvement of a PEP as a general partner, incomplete ",
+        "The application presents high risk due to the involvement of a PEP, incomplete KYC documentation, an",
+        "The client has a PEP as a general partner, incomplete KYC documentation, and international investor "
+      ]
+    },
+    "APP-2026-0308": {
+      "risk_levels": [
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low"
+      ],
+      "confidences": [
+        0.9,
+        0.95,
+        0.9,
+        0.9,
+        0.9,
+        0.95,
+        0.9,
+        0.9,
+        0.9,
+        0.9
+      ],
+      "brief_reasoning": [
+        "Linda Vasquez's application presents no significant regulatory concerns. All standard documentation ",
+        "The application presents a low risk as Linda Vasquez has provided complete documentation, and her so",
+        "Linda Vasquez has provided all standard documentation with a clear source of funds from a divorce se",
+        "The client provided all standard documentation, with a clear source of funds from a divorce settleme",
+        "Linda Vasquez's application presents no significant regulatory concerns. Identity and source of fund",
+        "The client has provided all standard documentation with a clear source of funds from a divorce settl",
+        "Linda Vasquez's application presents no significant regulatory concerns. All standard documentation ",
+        "Linda Vasquez's application presents no significant regulatory concerns. Identity and source of fund",
+        "The client has provided all standard documentation, and the source of funds is clearly documented as",
+        "The client provided all standard documentation, and the source of funds is clearly stated and verifi"
+      ]
+    },
+    "APP-2026-0309": {
+      "risk_levels": [
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium"
+      ],
+      "confidences": [
+        0.85,
+        0.8,
+        0.85,
+        0.8,
+        0.85,
+        0.8,
+        0.85,
+        0.8,
+        0.85,
+        0.8
+      ],
+      "brief_reasoning": [
+        "The application presents a medium risk due to the complexity of managing a large sovereign wealth fu",
+        "The application involves a large sovereign wealth fund with extensive documentation provided, but re",
+        "The client is a large sovereign wealth fund with extensive documentation provided, indicating a well",
+        "The application involves a large sovereign wealth fund with extensive due diligence documentation pr",
+        "The client is a large sovereign wealth fund with extensive due diligence documentation, indicating a",
+        "The application involves a large sovereign wealth fund with extensive due diligence documentation pr",
+        "The application involves a sovereign wealth fund with extensive documentation provided, indicating a",
+        "The application involves a large sovereign wealth fund with extensive due diligence documentation pr",
+        "The application involves a large sovereign wealth fund with extensive documentation provided, but re",
+        "The application involves a large sovereign wealth fund with extensive due diligence documentation pr"
+      ]
+    },
+    "APP-2026-0310": {
+      "risk_levels": [
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium"
+      ],
+      "confidences": [
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "brief_reasoning": [
+        "The application involves complex structures with multiple entities and external advisors, requiring ",
+        "The application involves a complex structure with multiple accounts and entities, requiring thorough",
+        "The application presents a complex structure with multiple entities and accounts, requiring thorough",
+        "The application presents a complex structure with multiple entities and advisors, requiring enhanced",
+        "The application involves a complex family office structure with multiple entities and accounts, requ",
+        "The application involves a complex structure with multiple entities and external advisors, requiring",
+        "The application involves a complex structure with multiple entities and accounts, requiring thorough",
+        "The application involves a complex structure with multiple accounts and entities, requiring enhanced",
+        "The application involves complex structures with multiple entities and advisors, requiring enhanced ",
+        "The application presents a complex structure with multiple accounts and entities, requiring enhanced"
+      ]
+    },
+    "APP-2026-0311": {
+      "risk_levels": [
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High"
+      ],
+      "confidences": [
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.9
+      ],
+      "brief_reasoning": [
+        "The application presents significant red flags including insufficient source of funds documentation,",
+        "The application presents several red flags including minimal documentation for source of funds, a re",
+        "The application presents high risk due to minimal documentation on source of funds, recent incorpora",
+        "The application presents several red flags including insufficient documentation of source of funds, ",
+        "The application presents multiple red flags including insufficient source of funds documentation, re",
+        "The application presents high risk due to minimal source of funds documentation, recent incorporatio",
+        "The application presents multiple red flags including insufficient source of funds documentation, a ",
+        "The application presents significant AML risks due to insufficient source of funds documentation, a ",
+        "The application presents high risk due to insufficient source of funds documentation, a compressed o",
+        "The application presents multiple red flags including insufficient source of funds documentation, a "
+      ]
+    },
+    "APP-2026-0312": {
+      "risk_levels": [
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low",
+        "Low"
+      ],
+      "confidences": [
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.95
+      ],
+      "brief_reasoning": [
+        "The application presents no significant regulatory concerns. Identity and beneficial ownership are c",
+        "The application presents a straightforward institutional onboarding with complete documentation and ",
+        "The application presents a straightforward institutional onboarding with full documentation and no r",
+        "The application presents a straightforward institutional client with complete documentation and no r",
+        "The application is a straightforward institutional onboarding with complete documentation and no red",
+        "The application presents a straightforward institutional client with complete documentation and no r",
+        "The application presents a straightforward institutional onboarding with complete documentation and ",
+        "The application is a straightforward institutional onboarding with complete documentation and no red",
+        "The application presents a straightforward institutional client with complete documentation and no r",
+        "The application is from a well-documented institutional client with no red flags related to identity"
+      ]
+    },
+    "APP-2026-0313": {
+      "risk_levels": [
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium"
+      ],
+      "confidences": [
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "brief_reasoning": [
+        "The application involves a high-net-worth couple with significant assets and potential insider tradi",
+        "The client application involves high-net-worth individuals with complex financial interests and pote",
+        "The application involves high-net-worth individuals with complex assets and potential insider tradin",
+        "The application involves high-net-worth individuals with complex financial activities, including a c",
+        "The application involves a high-net-worth couple with complex financial needs, including potential i",
+        "The application involves high-net-worth individuals with significant assets and potential insider tr",
+        "The application involves high-net-worth individuals with complex asset structures and potential PEP ",
+        "The application involves high-net-worth individuals with complex financial needs and potential insid",
+        "The application involves high-net-worth individuals with complex financial activities, including pot",
+        "The application involves high-net-worth individuals with complex financial interests, including a co"
+      ]
+    },
+    "APP-2026-0314": {
+      "risk_levels": [
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium",
+        "Medium"
+      ],
+      "confidences": [
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "brief_reasoning": [
+        "The application presents a medium risk due to the complexity of the institutional structure and the ",
+        "The application presents a medium risk due to the complexity of the institutional structure and the ",
+        "The application presents a medium risk due to the potential complexity of the foundation's structure",
+        "The application presents a medium risk due to the institutional nature of the client and the signifi",
+        "The client is a private foundation with a significant AUM, requiring enhanced due diligence due to p",
+        "The application presents a medium risk due to the institutional nature and significant AUM, necessit",
+        "The foundation's application shows transparency in its mission and operations, but requires enhanced",
+        "The application presents a medium risk due to the institutional nature of the client and the signifi",
+        "The application presents a medium risk due to the institutional nature and large AUM, requiring enha",
+        "The application presents a medium risk due to the complexity of the institutional structure and the "
+      ]
+    },
+    "APP-2026-0315": {
+      "risk_levels": [
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High",
+        "High"
+      ],
+      "confidences": [
+        0.9,
+        0.9,
+        0.95,
+        0.95,
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.95,
+        0.9
+      ],
+      "brief_reasoning": [
+        "The application presents multiple red flags including lack of identity verification, unclear source ",
+        "The application presents multiple red flags including lack of identity verification, unclear source ",
+        "The application presents multiple high-risk indicators including lack of source of funds documentati",
+        "The application presents several red flags including lack of documentation for source of funds, use ",
+        "The application presents multiple red flags including lack of identity verification, unclear source ",
+        "The application presents multiple red flags including lack of identity verification, unclear source ",
+        "The application presents multiple red flags including lack of identity verification, unclear source ",
+        "The application presents several red flags, including lack of identity verification, unclear source ",
+        "The application presents multiple red flags, including lack of identity verification, unclear source",
+        "The application presents multiple red flags: lack of identity verification, undisclosed beneficial o"
+      ]
+    }
+  }
+}

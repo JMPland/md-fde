@@ -1,0 +1,11 @@
+Analyze the following client application for compliance and AML risk:
+
+Client Name: {client_name}
+Client Type: {client_type}
+Requested Services: {requested_services}
+Estimated AUM: ${estimated_aum:,}
+
+Application Description:
+{description}
+
+Provide your assessment in the JSON format specified in your system instructions. Cite specific application details in your analysis.

@@ -1,0 +1,13 @@
+Create an onboarding summary for the operations team based on this client application:
+
+Application ID: {application_id}
+Client Name: {client_name}
+Client Type: {client_type}
+Requested Services: {requested_services}
+Estimated AUM: ${estimated_aum:,}
+Description: {description}
+
+Risk Assessment: {risk_level} Risk
+Risk Summary: {brief_reasoning}
+
+Generate your summary in the JSON format specified in your system instructions.

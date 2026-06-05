@@ -1,0 +1,24 @@
+{
+  "boards": {
+    "compliance": {
+      "id": "5097762445",
+      "name": "Client Onboarding - Compliance Review",
+      "url": "https://monday.com/boards/5097762445",
+      "created": "2026-06-02T22:33:07.024024"
+    },
+    "operations": {
+      "id": "5097963909",
+      "name": "Client Intake & Operations",
+      "url": "https://monday.com/boards/5097963909",
+      "created": "2026-06-05T14:26:51.455960"
+    },
+    "risk": null,
+    "revenue": null,
+    "compliance_queue": {
+      "id": "5097964088",
+      "name": "Compliance Review Queue",
+      "url": "https://monday.com/boards/5097964088",
+      "created": "2026-06-05T14:27:12.937054"
+    }
+  }
+}

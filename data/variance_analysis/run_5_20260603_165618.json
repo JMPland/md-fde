@@ -1,0 +1,467 @@
+[
+  {
+    "application_id": "APP-2026-0301",
+    "client_name": "Greenfield State Pension Fund",
+    "client_type": "Institutional",
+    "requested_services": "Equity and Fixed Income Management",
+    "estimated_aum": 750000000,
+    "submission_date": "01/06/2026",
+    "description": "State pension fund seeking to allocate $750M across domestic equity and investment-grade fixed income strategies. Standard institutional documentation package received including board resolution, investment policy statement, and authorized signatory list. Existing relationship with our fixed income team through a prior sub-advisory arrangement. Requesting standard onboarding timeline.",
+    "risk_level": "Low",
+    "confidence": 0.95,
+    "brief_reasoning": "The Greenfield State Pension Fund is a state-managed institutional client with complete documentation and no red flags. No PEP involvement or offshore jurisdiction risks identified.",
+    "detailed_analysis": {
+      "identity_verification": "Assessment against FinCEN 31 CFR 1010.230(b)(1) - identity verification requirements: No concerns identified. The client is a state pension fund with standard institutional documentation.",
+      "source_of_funds": "Analysis against FATF Rec 10 - source of funds transparency and documentation: No concerns identified. The source of funds is consistent with a state pension fund's profile and purpose.",
+      "beneficial_ownership": "Evaluation against FinCEN 31 CFR 1010.230(b)(1) - beneficial ownership (\u226525%) clarity: No concerns identified. As a state pension fund, beneficial ownership is not applicable in the traditional sense.",
+      "pep_status": "Assessment against FATF Rec 12 - Politically Exposed Person identification and enhanced DD requirements: No concerns identified. No PEP status applicable to the state pension fund.",
+      "jurisdiction_risk": "Analysis of offshore/high-risk jurisdiction involvement per FATF standards: No concerns identified. The fund operates within domestic jurisdiction with no offshore involvement.",
+      "documentation_gaps": "Identification of missing documentation required under CDD rule: No concerns identified. All required documentation has been provided.",
+      "behavioral_flags": "Red flags per SAR consideration standard (31 CFR 1023.320) - evasion, reluctance, inconsistencies: No concerns identified. The client has not exhibited any behavioral red flags.",
+      "recommended_actions": "Required compliance actions with regulatory basis: Standard monitoring and periodic review as per FinCEN CDD Rule 31 CFR 1010.230 to ensure ongoing compliance."
+    },
+    "onboarding_summary": {
+      "client_profile": "The client is the Greenfield State Pension Fund, a state-managed institutional entity with a significant asset base. Their source of wealth is derived from state pension contributions and investments. They have an existing relationship with our fixed income team through a prior sub-advisory arrangement.",
+      "services_requested": "The client is requesting equity and fixed income management services for an estimated AUM of $750,000,000. They require allocation across domestic equity and investment-grade fixed income strategies. No special requirements or complexity factors have been identified beyond standard institutional needs.",
+      "complexity_assessment": "Simple - The client has provided a complete documentation package, and there is an existing relationship with our fixed income team, minimizing complexity.",
+      "risk_context": "Low Risk - The Greenfield State Pension Fund is a well-documented, state-managed entity with no identified red flags, PEP involvement, or offshore jurisdiction risks.",
+      "next_actions": "\u2022 Verify receipt and completeness of the institutional documentation package, including board resolution and investment policy statement\\n\u2022 Coordinate with the fixed income team to review and transition any existing sub-advisory arrangements\\n\u2022 Initiate the standard onboarding process, ensuring all compliance checks are completed\\n\u2022 Schedule a kick-off meeting with the client to confirm investment strategies and timelines",
+      "timeline_expectation": "Standard",
+      "coordination_required": "Coordinate with the fixed income team for transition details and any further client engagement"
+    }
+  },
+  {
+    "application_id": "APP-2026-0302",
+    "client_name": "Margaret and Theodore Ashworth",
+    "client_type": "High-Net-Worth Individual",
+    "requested_services": "Wealth Management",
+    "estimated_aum": 28000000,
+    "submission_date": "01/07/2026",
+    "description": "Retired couple referred by existing client. U.S.-based, primary residence in Connecticut. Assets from a combination of executive compensation, real estate sales, and inheritance. Seeking discretionary portfolio management with an income focus and moderate risk tolerance. Standard documentation provided. Straightforward case.",
+    "risk_level": "Low",
+    "confidence": 0.95,
+    "brief_reasoning": "The application presents a straightforward case with complete documentation and no red flags. The clients are U.S.-based with verifiable sources of wealth and no indication of PEP status or offshore involvement.",
+    "detailed_analysis": {
+      "identity_verification": "Assessment against FinCEN 31 CFR 1010.230(b)(1) - identity verification requirements: No concerns identified. Standard documentation provided and verified.",
+      "source_of_funds": "Analysis against FATF Rec 10 - source of funds transparency and documentation: No concerns identified. Sources include executive compensation, real estate sales, and inheritance, consistent with client profile.",
+      "beneficial_ownership": "Evaluation against FinCEN 31 CFR 1010.230(b)(1) - beneficial ownership (\u226525%) clarity: No concerns identified. The clients are individuals with no complex ownership structures.",
+      "pep_status": "Assessment against FATF Rec 12 - Politically Exposed Person identification and enhanced DD requirements: No concerns identified. No indication of PEP status.",
+      "jurisdiction_risk": "Analysis of offshore/high-risk jurisdiction involvement per FATF standards: No concerns identified. Clients are U.S.-based with no offshore involvement.",
+      "documentation_gaps": "Identification of missing documentation required under CDD rule: No concerns identified. All required documentation is complete.",
+      "behavioral_flags": "Red flags per SAR consideration standard (31 CFR 1023.320) - evasion, reluctance, inconsistencies: No concerns identified. Client behavior is consistent with legitimate business.",
+      "recommended_actions": "Required compliance actions with regulatory basis: Continue standard monitoring as per FinCEN CDD Rule and BSA/AML guidelines. No enhanced due diligence required."
+    },
+    "onboarding_summary": {
+      "client_profile": "Margaret and Theodore Ashworth are a retired couple residing in Connecticut. They have accumulated wealth through executive compensation, real estate sales, and inheritance. They were referred by an existing client, indicating a trusted relationship.",
+      "services_requested": "The clients are seeking discretionary portfolio management with a focus on generating income while maintaining a moderate risk tolerance. They require standard wealth management services without any special complexity factors.",
+      "complexity_assessment": "Simple - The case is straightforward with complete documentation and no identified complexities.",
+      "risk_context": "Low Risk - The clients are U.S.-based with verifiable sources of wealth. There are no red flags, PEP status, or offshore involvement.",
+      "next_actions": "\u2022 Review and verify the provided documentation for accuracy.\\n\u2022 Set up client accounts in the portfolio management system.\\n\u2022 Coordinate with the wealth management team to draft an initial investment strategy proposal.\\n\u2022 Schedule an introductory call with the clients to confirm details and preferences.",
+      "timeline_expectation": "Standard",
+      "coordination_required": "None"
+    }
+  },
+  {
+    "application_id": "APP-2026-0303",
+    "client_name": "Apex Global Holdings Ltd",
+    "client_type": "Corporate",
+    "requested_services": "Multi-Asset Management",
+    "estimated_aum": 500000000,
+    "submission_date": "01/08/2026",
+    "description": "Corporate entity registered in an offshore jurisdiction seeking to open a managed account for multi-asset investment. Ownership structure involves three layers of intermediate holding companies across multiple jurisdictions. Beneficial ownership is difficult to determine from submitted documentation \u2014 the listed directors appear to be nominee directors from a corporate services firm rather than actual principals. Source of funds documentation references 'diversified business interests' but provides no supporting detail. Client is requesting expedited processing and has pushed back on repeated requests for additional ownership and source-of-funds documentation.",
+    "risk_level": "High",
+    "confidence": 0.95,
+    "brief_reasoning": "The application presents significant AML risks due to unclear beneficial ownership, lack of source of funds documentation, and involvement of an offshore jurisdiction. The client's pushback on documentation requests further elevates the risk.",
+    "detailed_analysis": {
+      "identity_verification": "Assessment against FinCEN 31 CFR 1010.230(b)(1) - identity verification requirements: The use of nominee directors and lack of clear beneficial ownership documentation indicates a failure to meet identity verification standards.",
+      "source_of_funds": "Analysis against FATF Rec 10 - source of funds transparency and documentation: The description of 'diversified business interests' without supporting documentation fails to meet the requirement for a documented and verifiable source of wealth.",
+      "beneficial_ownership": "Evaluation against FinCEN 31 CFR 1010.230(b)(1) - beneficial ownership (\u226525%) clarity: The complex ownership structure with nominee directors and lack of transparency in beneficial ownership is a significant red flag.",
+      "pep_status": "Assessment against FATF Rec 12 - Politically Exposed Person identification and enhanced DD requirements: No PEP status disclosed, but lack of transparency in ownership raises concerns about potential undisclosed PEP involvement.",
+      "jurisdiction_risk": "Analysis of offshore/high-risk jurisdiction involvement per FATF standards: The registration in an offshore jurisdiction without a clear legitimate business purpose increases the risk profile.",
+      "documentation_gaps": "Identification of missing documentation required under CDD rule: Missing detailed ownership and source of funds documentation as required by FinCEN CDD Rule.",
+      "behavioral_flags": "Red flags per SAR consideration standard (31 CFR 1023.320) - evasion, reluctance, inconsistencies: Client's pushback on documentation requests and request for expedited processing are indicative of potential evasion tactics.",
+      "recommended_actions": "Required compliance actions with regulatory basis: Conduct enhanced due diligence, including obtaining detailed beneficial ownership and source of funds documentation, and consider filing a Suspicious Activity Report (SAR) based on current red flags."
+    },
+    "onboarding_summary": {
+      "client_profile": "Apex Global Holdings Ltd is a corporate entity registered in an offshore jurisdiction. The company has a complex ownership structure involving multiple layers of intermediate holding companies. The beneficial ownership is unclear, with nominee directors listed.",
+      "services_requested": "The client is requesting multi-asset management services for an estimated AUM of $500,000,000. They have requested expedited processing but have not provided sufficient documentation on ownership and source of funds.",
+      "complexity_assessment": "Complex - The onboarding process is complicated by the opaque ownership structure, involvement of offshore jurisdictions, and lack of clear documentation.",
+      "risk_context": "High Risk - The application is flagged for significant AML risks due to unclear beneficial ownership and insufficient source of funds documentation. The client's resistance to providing additional information further elevates the risk.",
+      "next_actions": "\u2022 Request a detailed organizational chart to clarify ownership structure.\\n\u2022 Insist on comprehensive source of funds documentation.\\n\u2022 Conduct enhanced due diligence with a focus on verifying beneficial ownership.\\n\u2022 Engage the compliance team to assess potential AML risks.\\n\u2022 Schedule a meeting with the client to discuss documentation requirements and address pushback.",
+      "timeline_expectation": "Extended - Due to high risk and documentation issues, expect delays in the onboarding process.",
+      "coordination_required": "Coordination with the compliance department and possibly external legal advisors to ensure all AML and KYC requirements are met."
+    }
+  },
+  {
+    "application_id": "APP-2026-0304",
+    "client_name": "Pacific Northwest Teachers Retirement System",
+    "client_type": "Institutional",
+    "requested_services": "Fixed Income and Real Assets",
+    "estimated_aum": 1200000000,
+    "submission_date": "01/09/2026",
+    "description": "Public pension fund seeking to allocate $1.2B across investment-grade fixed income and real asset strategies. Full documentation package received. Investment committee approval confirmed. Dedicated relationship manager already assigned. Client has a 10-year track record with a competing firm and is transitioning assets. Requesting a phased onboarding \u2014 $400M initial, remainder over 6 months. Compliance review expected to be straightforward.",
+    "risk_level": "Low",
+    "confidence": 0.95,
+    "brief_reasoning": "The application from Pacific Northwest Teachers Retirement System is a public pension fund with a clear and transparent structure, full documentation, and no red flags related to PEP status or offshore jurisdiction involvement.",
+    "detailed_analysis": {
+      "identity_verification": "Assessment against FinCEN 31 CFR 1010.230(b)(1) - identity verification requirements: No concerns identified as the client is a well-established public pension fund with a 10-year track record.",
+      "source_of_funds": "Analysis against FATF Rec 10 - source of funds transparency and documentation: The source of funds is consistent with the client profile as a public pension fund, with documented investment committee approval.",
+      "beneficial_ownership": "Evaluation against FinCEN 31 CFR 1010.230(b)(1) - beneficial ownership (\u226525%) clarity: No concerns identified; as a public pension fund, there are no complex ownership structures.",
+      "pep_status": "Assessment against FATF Rec 12 - Politically Exposed Person identification and enhanced DD requirements: No PEP status identified, as the client is an institutional entity.",
+      "jurisdiction_risk": "Analysis of offshore/high-risk jurisdiction involvement per FATF standards: No offshore or high-risk jurisdiction involvement identified.",
+      "documentation_gaps": "Identification of missing documentation required under CDD rule: No concerns identified; full documentation package received.",
+      "behavioral_flags": "Red flags per SAR consideration standard (31 CFR 1023.320) - evasion, reluctance, inconsistencies: No behavioral red flags identified; the client has a straightforward compliance review process.",
+      "recommended_actions": "Required compliance actions with regulatory basis: Continue with standard onboarding procedures, ensuring ongoing monitoring per FinCEN CDD Rule."
+    },
+    "onboarding_summary": {
+      "client_profile": "Pacific Northwest Teachers Retirement System is a public pension fund with a strong 10-year track record at a competing firm. They are transitioning $1.2B in assets, with a dedicated relationship manager already assigned.",
+      "services_requested": "The client is seeking to allocate funds into investment-grade fixed income and real asset strategies. They require a phased onboarding process with an initial $400M and the remainder over the next 6 months.",
+      "complexity_assessment": "Moderate - The phased onboarding and large asset size introduce complexity, but the straightforward compliance review mitigates this.",
+      "risk_context": "Low Risk - The client is a public pension fund with transparent operations, full documentation, and no involvement with PEPs or offshore jurisdictions.",
+      "next_actions": "\u2022 Review and verify full documentation package\\n\u2022 Coordinate with the dedicated relationship manager to establish communication protocols\\n\u2022 Initiate phased onboarding process for initial $400M\\n\u2022 Schedule compliance review session\\n\u2022 Prepare systems for subsequent asset transfers over 6 months",
+      "timeline_expectation": "Extended - Due to the phased onboarding approach over 6 months",
+      "coordination_required": "Coordination with the dedicated relationship manager and compliance team"
+    }
+  },
+  {
+    "application_id": "APP-2026-0305",
+    "client_name": "James Okafor",
+    "client_type": "High-Net-Worth Individual",
+    "requested_services": "Wealth Management and Trust Services",
+    "estimated_aum": 42000000,
+    "submission_date": "01/10/2026",
+    "description": "U.S. citizen currently on a multi-year overseas work assignment for a multinational energy company. Source of wealth is executive compensation and stock options from 18-year career. Seeking wealth management services including a generation-skipping trust and two irrevocable life insurance trusts. Multiple entity structures will be involved. Requesting coordination with his estate planning attorney. Moderate complexity due to international residency and trust structures.",
+    "risk_level": "Medium",
+    "confidence": 0.8,
+    "brief_reasoning": "The application involves moderate complexity due to international residency and multiple trust structures. While the source of wealth is documented and verifiable, the use of multiple entities requires enhanced due diligence to ensure transparency.",
+    "detailed_analysis": {
+      "identity_verification": "Identity verification appears complete as per FinCEN 31 CFR 1010.230(b)(1). No concerns identified regarding documentation authenticity.",
+      "source_of_funds": "Source of funds is consistent with the client profile, being executive compensation and stock options, aligning with FATF Rec 10. No concerns identified.",
+      "beneficial_ownership": "The use of multiple entity structures necessitates clear identification of beneficial ownership as per FinCEN 31 CFR 1010.230(b)(1). Enhanced due diligence is recommended to ensure transparency.",
+      "pep_status": "No PEP status identified, aligning with FATF Rec 12. No enhanced due diligence required on this basis.",
+      "jurisdiction_risk": "Client is on an overseas assignment, but no high-risk jurisdictions are explicitly mentioned. Monitoring for offshore involvement per FATF standards is advised.",
+      "documentation_gaps": "No immediate documentation gaps identified, but ongoing monitoring is recommended due to the complexity of trust structures.",
+      "behavioral_flags": "No behavioral red flags identified per SAR consideration standard (31 CFR 1023.320). Client appears cooperative with documentation requests.",
+      "recommended_actions": "Conduct enhanced due diligence focusing on beneficial ownership transparency and ongoing monitoring of international activities. Ensure coordination with estate planning attorney is documented to maintain compliance."
+    },
+    "onboarding_summary": {
+      "client_profile": "James Okafor is a high-net-worth individual, a U.S. citizen on a multi-year overseas work assignment for a multinational energy company. His wealth primarily stems from executive compensation and stock options accumulated over an 18-year career.",
+      "services_requested": "James is requesting wealth management services, including a generation-skipping trust and two irrevocable life insurance trusts. The services involve multiple entity structures and require coordination with his estate planning attorney.",
+      "complexity_assessment": "Moderate - The complexity arises from international residency and the establishment of multiple trust structures.",
+      "risk_context": "Medium Risk - The international aspect and multiple entities necessitate enhanced due diligence to ensure transparency and compliance.",
+      "next_actions": "\u2022 Verify and document the source of wealth and stock options.\\n\u2022 Conduct enhanced due diligence on the multiple entity structures.\\n\u2022 Coordinate with compliance for international residency considerations.\\n\u2022 Set up a meeting with the estate planning attorney for trust structuring.\\n\u2022 Prepare documentation for the generation-skipping trust and life insurance trusts.",
+      "timeline_expectation": "Standard",
+      "coordination_required": "Estate Planning Attorney"
+    }
+  },
+  {
+    "application_id": "APP-2026-0306",
+    "client_name": "Brightpath University Endowment",
+    "client_type": "Institutional",
+    "requested_services": "Equity and Alternatives",
+    "estimated_aum": 320000000,
+    "submission_date": "01/10/2026",
+    "description": "University endowment seeking to allocate $320M across domestic equity, international equity, and alternative strategies (hedge fund allocation). Investment committee documentation provided. Endowment has specific ESG exclusion requirements \u2014 no fossil fuels, no private prisons, no tobacco. Board resolution pending final signature. Requesting that onboarding begin in parallel with the final approval to meet a Q2 funding deadline.",
+    "risk_level": "Medium",
+    "confidence": 0.8,
+    "brief_reasoning": "The application is from a reputable institutional client with a clear investment mandate. However, the pending board resolution and parallel onboarding request indicate a need for enhanced due diligence to ensure compliance with regulatory frameworks.",
+    "detailed_analysis": {
+      "identity_verification": "Assessment against FinCEN 31 CFR 1010.230(b)(1) - identity verification requirements: The client is an institutional entity with provided investment committee documentation. No concerns identified regarding identity verification.",
+      "source_of_funds": "Analysis against FATF Rec 10 - source of funds transparency and documentation: The source of funds is consistent with a university endowment's profile, but documentation supporting the exact source of the $320M allocation should be verified.",
+      "beneficial_ownership": "Evaluation against FinCEN 31 CFR 1010.230(b)(1) - beneficial ownership (\u226525%) clarity: As an institutional client, beneficial ownership is not applicable in the traditional sense, but transparency regarding the endowment's governance and decision-making process is required.",
+      "pep_status": "Assessment against FATF Rec 12 - Politically Exposed Person identification and enhanced DD requirements: No PEP concerns identified as the client is a university endowment.",
+      "jurisdiction_risk": "Analysis of offshore/high-risk jurisdiction involvement per FATF standards: No offshore or high-risk jurisdiction involvement identified; investments are in domestic and international equities and alternatives.",
+      "documentation_gaps": "Identification of missing documentation required under CDD rule: Pending board resolution indicates a gap in final approval documentation, which should be addressed before final onboarding.",
+      "behavioral_flags": "Red flags per SAR consideration standard (31 CFR 1023.320) - evasion, reluctance, inconsistencies: The request for parallel onboarding with pending approval suggests a potential rush, but no explicit evasion or reluctance identified.",
+      "recommended_actions": "Required compliance actions with regulatory basis: Ensure receipt of the final board resolution before completing onboarding (FinCEN CDD Rule). Conduct enhanced due diligence on the source of funds to verify alignment with the endowment's stated investment strategy (FATF Rec 10)."
+    },
+    "onboarding_summary": {
+      "client_profile": "Brightpath University Endowment is an institutional client managing a substantial endowment fund, sourced from university donations and investments. They have a structured investment committee and are seeking to diversify their portfolio with an emphasis on ESG compliance.",
+      "services_requested": "The client requests allocation services across domestic and international equity markets, as well as alternative strategies including hedge funds. They require adherence to specific ESG exclusions: no investments in fossil fuels, private prisons, or tobacco.",
+      "complexity_assessment": "Complex - The complexity arises from the need for ESG compliance, diverse asset allocation, and the parallel onboarding process pending board resolution.",
+      "risk_context": "Medium Risk - The client is reputable and institutional, but the pending board resolution and ESG requirements necessitate careful compliance checks and documentation verification.",
+      "next_actions": "\u2022 Initiate ESG compliance review to ensure all investment options meet exclusion criteria\n\u2022 Begin preliminary onboarding documentation and account setup, pending board resolution\n\u2022 Coordinate with the investment committee to finalize asset allocation strategies\n\u2022 Prepare a compliance checklist specific to ESG requirements",
+      "timeline_expectation": "Expedited - Onboarding needs to be completed by Q2 to meet the funding deadline.",
+      "coordination_required": "Coordination with the client's investment committee and legal advisors is required to finalize documentation and ensure compliance."
+    }
+  },
+  {
+    "application_id": "APP-2026-0307",
+    "client_name": "Velocity Venture Partners LLC",
+    "client_type": "Corporate",
+    "requested_services": "Alternative Investments",
+    "estimated_aum": 85000000,
+    "submission_date": "01/12/2026",
+    "description": "Venture capital firm seeking to place $85M in our alternative investment strategies on behalf of their fund's limited partners. General partner is a former senior government official who left office 14 months ago \u2014 compliance pre-screening recommended due to politically exposed person (PEP) status. Fund documentation lists investors from multiple countries across several regions. KYC documentation is partially complete \u2014 missing certified copies of fund formation documents and an updated list of limited partners.",
+    "risk_level": "High",
+    "confidence": 0.9,
+    "brief_reasoning": "The application presents high risk due to the involvement of a PEP, incomplete KYC documentation, and potential jurisdictional risks. Enhanced due diligence is required as per FATF Rec 12 and FinCEN CDD Rule.",
+    "detailed_analysis": {
+      "identity_verification": "Assessment against FinCEN 31 CFR 1010.230(b)(1) - identity verification requirements: Incomplete KYC documentation, missing certified copies of fund formation documents.",
+      "source_of_funds": "Analysis against FATF Rec 10 - source of funds transparency and documentation: Source of funds is not fully documented, raising concerns about transparency.",
+      "beneficial_ownership": "Evaluation against FinCEN 31 CFR 1010.230(b)(1) - beneficial ownership (\u226525%) clarity: Unclear beneficial ownership due to missing updated list of limited partners.",
+      "pep_status": "Assessment against FATF Rec 12 - Politically Exposed Person identification and enhanced DD requirements: General partner is a former senior government official, requiring enhanced due diligence.",
+      "jurisdiction_risk": "Analysis of offshore/high-risk jurisdiction involvement per FATF standards: Potential jurisdictional risk due to investors from multiple countries, requiring further analysis.",
+      "documentation_gaps": "Identification of missing documentation required under CDD rule: Missing certified copies of fund formation documents and updated list of limited partners.",
+      "behavioral_flags": "Red flags per SAR consideration standard (31 CFR 1023.320) - evasion, reluctance, inconsistencies: No explicit behavioral flags identified, but documentation gaps suggest potential evasion.",
+      "recommended_actions": "Required compliance actions with regulatory basis: Conduct enhanced due diligence on PEP status as per FATF Rec 12, obtain missing documentation per FinCEN CDD Rule, and assess jurisdictional risks."
+    },
+    "onboarding_summary": {
+      "client_profile": "Velocity Venture Partners LLC is a venture capital firm managing an estimated AUM of $85,000,000. The firm is led by a general partner who is a former senior government official, indicating potential political connections. The firm represents a diverse group of investors from various global regions.",
+      "services_requested": "The client seeks to invest $85M in alternative investment strategies. This requires tailored investment solutions to align with their fund's objectives and compliance with international investor regulations.",
+      "complexity_assessment": "Complex - The complexity arises from the involvement of a politically exposed person (PEP), incomplete KYC documentation, and the need to manage international investor compliance.",
+      "risk_context": "High Risk - Due to the presence of a PEP, incomplete KYC, and jurisdictional risks, enhanced due diligence is necessary. Compliance with FATF Rec 12 and FinCEN CDD Rule is critical.",
+      "next_actions": "\u2022 Initiate enhanced due diligence process focusing on PEP involvement\n\u2022 Obtain certified copies of fund formation documents\n\u2022 Request an updated list of limited partners\n\u2022 Coordinate with compliance for a comprehensive risk review\n\u2022 Complete KYC documentation and verify international investor details",
+      "timeline_expectation": "Extended - The onboarding process will be longer due to the need for enhanced due diligence and completion of missing documentation.",
+      "coordination_required": "Compliance department for enhanced due diligence and risk review; Legal team for documentation verification; Potential external advisors for international compliance guidance"
+    }
+  },
+  {
+    "application_id": "APP-2026-0308",
+    "client_name": "Linda Vasquez",
+    "client_type": "High-Net-Worth Individual",
+    "requested_services": "Wealth Management",
+    "estimated_aum": 9500000,
+    "submission_date": "01/13/2026",
+    "description": "Individual client referred through our branch in San Francisco. Recently divorced, assets are from the divorce settlement. Seeking conservative portfolio management with a focus on capital preservation. All standard documentation provided. Straightforward onboarding expected.",
+    "risk_level": "Low",
+    "confidence": 0.9,
+    "brief_reasoning": "Linda Vasquez's application presents no significant regulatory concerns. Identity and source of funds are well-documented, with no PEP status or offshore jurisdiction involvement.",
+    "detailed_analysis": {
+      "identity_verification": "Assessment against FinCEN 31 CFR 1010.230(b)(1) - identity verification requirements: No concerns identified. All standard documentation provided and verified.",
+      "source_of_funds": "Analysis against FATF Rec 10 - source of funds transparency and documentation: Source of funds is clearly documented as a divorce settlement, consistent with client profile.",
+      "beneficial_ownership": "Evaluation against FinCEN 31 CFR 1010.230(b)(1) - beneficial ownership (\u226525%) clarity: Not applicable as the client is an individual with no complex ownership structures.",
+      "pep_status": "Assessment against FATF Rec 12 - Politically Exposed Person identification and enhanced DD requirements: No PEP status identified or disclosed.",
+      "jurisdiction_risk": "Analysis of offshore/high-risk jurisdiction involvement per FATF standards: No offshore or high-risk jurisdiction involvement identified.",
+      "documentation_gaps": "Identification of missing documentation required under CDD rule: No concerns identified. All required documentation is complete.",
+      "behavioral_flags": "Red flags per SAR consideration standard (31 CFR 1023.320) - evasion, reluctance, inconsistencies: No behavioral red flags identified. Client's request is straightforward and consistent with provided information.",
+      "recommended_actions": "Required compliance actions with regulatory basis: Proceed with standard monitoring and due diligence as per FinCEN CDD Rule, ensuring ongoing monitoring of account activity."
+    },
+    "onboarding_summary": {
+      "client_profile": "Linda Vasquez is a high-net-worth individual recently divorced, with assets stemming from a divorce settlement. She was referred through our San Francisco branch and seeks wealth management services.",
+      "services_requested": "Linda is requesting wealth management services with an emphasis on conservative portfolio management focused on capital preservation. No special complexity factors are noted.",
+      "complexity_assessment": "Simple - Onboarding is straightforward due to complete documentation and low complexity in service requirements.",
+      "risk_context": "Low Risk - All identity and source of funds are well-documented. There are no significant regulatory concerns, PEP status, or offshore jurisdiction involvement.",
+      "next_actions": "\u2022 Verify all submitted documentation for accuracy and completeness\n\u2022 Set up initial client meeting to discuss portfolio management strategy\n\u2022 Coordinate with investment team to draft a conservative investment proposal\n\u2022 Prepare client account setup and ensure compliance checks are completed",
+      "timeline_expectation": "Standard - Onboarding is expected to follow the standard timeline due to low complexity and risk.",
+      "coordination_required": "None"
+    }
+  },
+  {
+    "application_id": "APP-2026-0309",
+    "client_name": "Northern Lights Sovereign Wealth Fund",
+    "client_type": "Institutional",
+    "requested_services": "Multi-Asset Management",
+    "estimated_aum": 2000000000,
+    "submission_date": "01/14/2026",
+    "description": "Large sovereign wealth fund seeking to allocate $2B across global equity, fixed income, and real asset strategies. Extensive due diligence documentation provided. The fund has its own compliance requirements and is requesting reciprocal KYC \u2014 they want to review our compliance practices as part of their due diligence on us. Requesting a dedicated onboarding team and weekly status calls. Largest potential new client relationship this quarter.",
+    "risk_level": "Medium",
+    "confidence": 0.85,
+    "brief_reasoning": "The client is a large sovereign wealth fund with extensive due diligence documentation, indicating a structured compliance approach. However, the request for reciprocal KYC and dedicated onboarding suggests a need for enhanced due diligence.",
+    "detailed_analysis": {
+      "identity_verification": "Assessment against FinCEN 31 CFR 1010.230(b)(1) - identity verification requirements: No concerns identified. The client is an institutional entity with comprehensive documentation.",
+      "source_of_funds": "Analysis against FATF Rec 10 - source of funds transparency and documentation: No concerns identified. The fund's source of wealth is consistent with its profile as a sovereign wealth fund.",
+      "beneficial_ownership": "Evaluation against FinCEN 31 CFR 1010.230(b)(1) - beneficial ownership (\u226525%) clarity: No concerns identified. The fund's ownership is transparent and aligns with its status as a sovereign entity.",
+      "pep_status": "Assessment against FATF Rec 12 - Politically Exposed Person identification and enhanced DD requirements: No direct PEP concerns identified, but enhanced due diligence is recommended due to the fund's potential connections to government officials.",
+      "jurisdiction_risk": "Analysis of offshore/high-risk jurisdiction involvement per FATF standards: No concerns identified. The fund operates within a recognized sovereign capacity.",
+      "documentation_gaps": "Identification of missing documentation required under CDD rule: No concerns identified. Documentation appears complete and thorough.",
+      "behavioral_flags": "Red flags per SAR consideration standard (31 CFR 1023.320) - evasion, reluctance, inconsistencies: The request for reciprocal KYC and dedicated onboarding team suggests a need for careful monitoring, but no evasive behavior is evident.",
+      "recommended_actions": "Required compliance actions with regulatory basis: Conduct enhanced due diligence due to the fund's size and potential PEP connections (FATF Rec 12). Establish a clear communication protocol for the reciprocal KYC request to ensure compliance with FinCEN CDD requirements."
+    },
+    "onboarding_summary": {
+      "client_profile": "Northern Lights Sovereign Wealth Fund is a large institutional client with an estimated AUM of $2 billion. The fund is government-owned and seeks to diversify its portfolio across global equity, fixed income, and real asset strategies. Their source of wealth is derived from national revenues and investments.",
+      "services_requested": "The client is requesting multi-asset management services. They require allocation across global equity, fixed income, and real asset strategies. Special requirements include reciprocal KYC and a dedicated onboarding team, along with weekly status calls.",
+      "complexity_assessment": "Complex - The complexity arises from the client's size, the need for reciprocal KYC, and their own compliance requirements. The request for a dedicated team and weekly calls adds to the complexity.",
+      "risk_context": "Medium Risk - The client is a sovereign wealth fund with structured compliance, but the reciprocal KYC request and dedicated onboarding team indicate a need for enhanced due diligence. This requires careful management of our compliance processes.",
+      "next_actions": "\u2022 Assign a dedicated onboarding team with expertise in institutional clients\\n\u2022 Schedule weekly status calls with the client\\n\u2022 Initiate reciprocal KYC process and prepare documentation for client review\\n\u2022 Coordinate with compliance to ensure alignment with the client's requirements\\n\u2022 Review and respond to the client's due diligence documentation",
+      "timeline_expectation": "Extended - Due to the complexity and size of the relationship, expect a longer onboarding process",
+      "coordination_required": "Coordination required with compliance department and potentially external legal advisors for KYC and due diligence processes"
+    }
+  },
+  {
+    "application_id": "APP-2026-0310",
+    "client_name": "Heritage Family Office",
+    "client_type": "Family Office",
+    "requested_services": "Comprehensive Wealth Management",
+    "estimated_aum": 175000000,
+    "submission_date": "01/15/2026",
+    "description": "Multi-generational family office managing wealth for 14 family members across three generations. Assets are distributed across trusts, LLCs, individual accounts, and a family foundation. Requesting consolidated reporting across all entities, tax-lot accounting, and coordination with three external advisors (tax attorney, estate planner, and insurance broker). Previous firm relationship ended due to dissatisfaction with reporting capabilities. Complex onboarding with an estimated 22 separate accounts to be established.",
+    "risk_level": "Medium",
+    "confidence": 0.8,
+    "brief_reasoning": "The application involves a complex family office structure with multiple entities and accounts, requiring enhanced due diligence. No immediate red flags, but complexity and potential PEP involvement necessitate a medium risk classification.",
+    "detailed_analysis": {
+      "identity_verification": "Assessment against FinCEN 31 CFR 1010.230(b)(1) - identity verification requirements: The application involves multiple entities and individuals, necessitating thorough identity verification for each. No refusal to provide identification noted.",
+      "source_of_funds": "Analysis against FATF Rec 10 - source of funds transparency and documentation: The source of funds is consistent with a family office managing multi-generational wealth, but detailed documentation will be required to verify the legitimacy of the wealth.",
+      "beneficial_ownership": "Evaluation against FinCEN 31 CFR 1010.230(b)(1) - beneficial ownership (\u226525%) clarity: The ownership structure is complex due to trusts and LLCs, requiring clear documentation to identify ultimate beneficial owners.",
+      "pep_status": "Assessment against FATF Rec 12 - Politically Exposed Person identification and enhanced DD requirements: No PEP status disclosed, but given the complexity and potential for high-profile family members, enhanced due diligence is recommended.",
+      "jurisdiction_risk": "Analysis of offshore/high-risk jurisdiction involvement per FATF standards: No specific mention of offshore jurisdictions, but the complexity of the structure warrants careful jurisdictional risk assessment.",
+      "documentation_gaps": "Identification of missing documentation required under CDD rule: Comprehensive documentation required for each entity and account, including beneficial ownership and source of funds verification.",
+      "behavioral_flags": "Red flags per SAR consideration standard (31 CFR 1023.320) - evasion, reluctance, inconsistencies: No behavioral red flags identified, but the complexity of the account structure requires careful monitoring.",
+      "recommended_actions": "Required compliance actions with regulatory basis: Conduct enhanced due diligence on all entities and individuals involved (FATF Rec 10, FinCEN CDD Rule). Verify beneficial ownership and source of funds thoroughly. Monitor for any PEP involvement (FATF Rec 12)."
+    },
+    "onboarding_summary": {
+      "client_profile": "Heritage Family Office is a multi-generational family office managing wealth for 14 family members across three generations. Their assets are distributed across trusts, LLCs, individual accounts, and a family foundation. The family office has transitioned from a previous firm due to dissatisfaction with reporting capabilities.",
+      "services_requested": "The client requests comprehensive wealth management services, including consolidated reporting across all entities, tax-lot accounting, and coordination with external advisors. The setup involves 22 separate accounts, requiring detailed and customized reporting solutions.",
+      "complexity_assessment": "Complex - Driven by the need to manage multiple entities and accounts, coordinate with external advisors, and provide tailored reporting solutions.",
+      "risk_context": "Medium Risk - The complexity of the family office structure and potential PEP involvement necessitate enhanced due diligence, although no immediate red flags are present.",
+      "next_actions": "\u2022 Initiate detailed account setup for 22 separate accounts\n\u2022 Develop customized reporting solutions to meet client needs\n\u2022 Conduct enhanced due diligence for compliance\n\u2022 Schedule coordination meetings with the tax attorney, estate planner, and insurance broker\n\u2022 Review and integrate previous firm's reporting data for seamless transition",
+      "timeline_expectation": "Extended - Due to the complexity and number of accounts involved, expect a longer onboarding timeline.",
+      "coordination_required": "Tax attorney, estate planner, insurance broker"
+    }
+  },
+  {
+    "application_id": "APP-2026-0311",
+    "client_name": "Eastbridge Trading Group Ltd",
+    "client_type": "Corporate",
+    "requested_services": "Fixed Income Management",
+    "estimated_aum": 45000000,
+    "submission_date": "01/16/2026",
+    "description": "Recently incorporated trading company seeking to invest $45M in short-duration fixed income as a cash management strategy. Company was formed just 8 months ago with limited operating history. Beneficial owner is also the sole director. Source of funds is described as 'trading profits' but supporting documentation is minimal \u2014 no audited financials or bank statements provided. Client insists on a compressed onboarding timeline and has expressed frustration with documentation requirements. Relationship manager flagged this for compliance pre-review.",
+    "risk_level": "High",
+    "confidence": 0.9,
+    "brief_reasoning": "The application presents multiple red flags including insufficient source of funds documentation, reluctance to provide information, and a rushed onboarding timeline, indicating potential AML risks.",
+    "detailed_analysis": {
+      "identity_verification": "Assessment against FinCEN 31 CFR 1010.230(b)(1) - The identity of the beneficial owner is clear as they are also the sole director, but the company's recent incorporation and limited history raise concerns.",
+      "source_of_funds": "Analysis against FATF Rec 10 - The source of funds is vaguely described as 'trading profits' with minimal supporting documentation, lacking audited financials or bank statements.",
+      "beneficial_ownership": "Evaluation against FinCEN 31 CFR 1010.230(b)(1) - Beneficial ownership is clear with a single owner, but the lack of transparency in the source of funds is problematic.",
+      "pep_status": "Assessment against FATF Rec 12 - No indication of PEP status, but lack of detailed background information on the beneficial owner limits this assessment.",
+      "jurisdiction_risk": "Analysis of offshore/high-risk jurisdiction involvement per FATF standards - No specific offshore or high-risk jurisdiction involvement is noted, but the company's recent formation and lack of history are concerning.",
+      "documentation_gaps": "Identification of missing documentation required under CDD rule - Significant gaps in documentation, particularly regarding the source of funds, with no audited financials or bank statements provided.",
+      "behavioral_flags": "Red flags per SAR consideration standard (31 CFR 1023.320) - The client's insistence on a compressed onboarding timeline and frustration with documentation requirements are notable red flags.",
+      "recommended_actions": "Required compliance actions with regulatory basis - Recommend enhanced due diligence, including obtaining comprehensive financial documentation and verifying the legitimacy of the source of funds, as per FATF Rec 10 and FinCEN CDD requirements."
+    },
+    "onboarding_summary": {
+      "client_profile": "Eastbridge Trading Group Ltd is a recently incorporated corporate client with an estimated AUM of $45,000,000. The company, formed 8 months ago, is directed by its sole beneficial owner. The source of funds is described as trading profits, but lacks detailed financial documentation.",
+      "services_requested": "The client is requesting Fixed Income Management services, specifically targeting short-duration fixed income products as part of a cash management strategy. They have expressed a need for a compressed onboarding timeline.",
+      "complexity_assessment": "Complex - The complexity is driven by the client's limited operating history, insufficient documentation regarding the source of funds, and the client's insistence on an expedited process.",
+      "risk_context": "High Risk - Key compliance considerations include potential AML risks due to minimal documentation of source of funds, the client's reluctance to provide information, and the urgency of the onboarding request.",
+      "next_actions": "\u2022 Initiate compliance pre-review to assess AML risks and address documentation gaps\\n\u2022 Request additional documentation from the client including bank statements and any available financials\\n\u2022 Schedule a meeting with the relationship manager to discuss client expectations and align on compliance requirements\\n\u2022 Prepare internal risk assessment report for review by senior compliance officers",
+      "timeline_expectation": "Expedited - The client has requested a faster than usual onboarding process, but this will depend on the availability of required documentation and compliance clearance.",
+      "coordination_required": "Coordination with Compliance Department for risk assessment and documentation review is required. No external parties are involved at this stage."
+    }
+  },
+  {
+    "application_id": "APP-2026-0312",
+    "client_name": "Midwest Municipal Workers Union",
+    "client_type": "Institutional",
+    "requested_services": "Fixed Income Management",
+    "estimated_aum": 180000000,
+    "submission_date": "01/17/2026",
+    "description": "Municipal workers union pension fund seeking conservative fixed income management for $180M. Full documentation package received including trust agreement, investment policy statement, and board resolution. Union has 12,000 members. Investment policy mandates investment-grade only, no derivatives. Straightforward institutional onboarding. Client's current manager is retiring and they are transitioning all assets.",
+    "risk_level": "Low",
+    "confidence": 0.95,
+    "brief_reasoning": "The application is a straightforward institutional onboarding with complete documentation and no red flags identified. The client is a municipal workers union with clear beneficial ownership and no PEP involvement.",
+    "detailed_analysis": {
+      "identity_verification": "Assessment against FinCEN 31 CFR 1010.230(b)(1) - identity verification requirements: No concerns identified. The client is a well-documented institutional entity with a clear identity.",
+      "source_of_funds": "Analysis against FATF Rec 10 - source of funds transparency and documentation: No concerns identified. The source of funds is clearly documented as a pension fund for municipal workers.",
+      "beneficial_ownership": "Evaluation against FinCEN 31 CFR 1010.230(b)(1) - beneficial ownership (\u226525%) clarity: No concerns identified. The union's structure is transparent with no complex ownership.",
+      "pep_status": "Assessment against FATF Rec 12 - Politically Exposed Person identification and enhanced DD requirements: No concerns identified. There is no indication of PEP involvement.",
+      "jurisdiction_risk": "Analysis of offshore/high-risk jurisdiction involvement per FATF standards: No concerns identified. The client operates within a domestic jurisdiction with no offshore involvement.",
+      "documentation_gaps": "Identification of missing documentation required under CDD rule: No concerns identified. All required documentation has been provided.",
+      "behavioral_flags": "Red flags per SAR consideration standard (31 CFR 1023.320) - evasion, reluctance, inconsistencies: No concerns identified. The client has been cooperative and transparent.",
+      "recommended_actions": "Required compliance actions with regulatory basis: Continue with standard monitoring as per BSA/AML requirements. No enhanced due diligence necessary."
+    },
+    "onboarding_summary": {
+      "client_profile": "The client is the Midwest Municipal Workers Union, an institutional client managing a pension fund for 12,000 municipal workers. The source of wealth is derived from member contributions and employer funding. The union is transitioning from a retiring manager.",
+      "services_requested": "The client requests conservative fixed income management for $180 million, adhering to an investment-grade only policy with no derivatives. The service is straightforward with a focus on conservative asset management.",
+      "complexity_assessment": "Simple - The onboarding is straightforward due to complete documentation and clear investment guidelines with no derivatives or high-risk assets involved.",
+      "risk_context": "Low Risk - The client is a municipal workers union with complete and clear documentation, no red flags, and no involvement of politically exposed persons (PEPs).",
+      "next_actions": "\u2022 Review and verify all received documentation for accuracy and completeness\\n\u2022 Coordinate with the investment team to align on the fixed income strategy\\n\u2022 Set up client account in the system and ensure compliance with investment policy\\n\u2022 Schedule a call with the client to confirm the transition timeline and any final questions",
+      "timeline_expectation": "Standard",
+      "coordination_required": "None"
+    }
+  },
+  {
+    "application_id": "APP-2026-0313",
+    "client_name": "Robert and Diane Mercer-Hastings",
+    "client_type": "High-Net-Worth Individual",
+    "requested_services": "Wealth Management and Estate Planning",
+    "estimated_aum": 67000000,
+    "submission_date": "01/18/2026",
+    "description": "Husband and wife \u2014 he is CEO of a publicly traded healthcare company; she is a partner at a law firm. Assets include concentrated stock position ($40M in employer stock), real estate portfolio, and cash from recent stock sales. Seeking diversification strategy for the concentrated position, comprehensive wealth management, and estate planning coordination. Application notes potential 10b5-1 plan involvement. Requires coordination with corporate counsel on trading window restrictions.",
+    "risk_level": "Medium",
+    "confidence": 0.8,
+    "brief_reasoning": "The application involves a high-net-worth couple with complex financial needs, including potential insider trading considerations due to the husband's CEO position. Enhanced due diligence is required to ensure compliance with securities regulations and to verify the source of funds.",
+    "detailed_analysis": {
+      "identity_verification": "Both Robert and Diane Mercer-Hastings are public figures with verifiable identities, meeting FinCEN 31 CFR 1010.230(b)(1) requirements. No concerns identified.",
+      "source_of_funds": "The source of funds is primarily from a concentrated stock position and recent stock sales, consistent with FATF Rec 10. Documentation of stock sales and real estate holdings should be reviewed to confirm legitimacy.",
+      "beneficial_ownership": "Beneficial ownership is clear with both individuals directly owning assets, consistent with FinCEN 31 CFR 1010.230(b)(1). No concerns identified.",
+      "pep_status": "No indication of PEP status under FATF Rec 12. Both individuals are in high-profile positions but do not meet PEP criteria. No concerns identified.",
+      "jurisdiction_risk": "No offshore or high-risk jurisdiction involvement noted, aligning with FATF standards. No concerns identified.",
+      "documentation_gaps": "Potential gap in documentation regarding the 10b5-1 plan and trading restrictions. This should be addressed to ensure compliance with securities regulations.",
+      "behavioral_flags": "No behavioral red flags identified under SAR consideration standard (31 CFR 1023.320). The application is straightforward with clear intentions.",
+      "recommended_actions": "Conduct enhanced due diligence on the source of funds, particularly the stock sales, and verify compliance with trading restrictions. Ensure coordination with corporate counsel regarding the 10b5-1 plan. This aligns with FinCEN CDD Rule and FATF Rec 10."
+    },
+    "onboarding_summary": {
+      "client_profile": "Robert and Diane Mercer-Hastings are a high-net-worth couple, with Robert serving as CEO of a publicly traded healthcare company and Diane as a partner at a law firm. Their wealth primarily stems from a concentrated stock position in Robert's employer, real estate holdings, and cash from recent stock sales.",
+      "services_requested": "The clients are seeking comprehensive wealth management and estate planning services. They require a diversification strategy for a $40M concentrated stock position and need coordination for estate planning. There is a potential involvement of a 10b5-1 plan and a need to manage trading window restrictions.",
+      "complexity_assessment": "Complex - The complexity arises from managing a large concentrated stock position, potential insider trading regulations, and the need for coordination with corporate counsel.",
+      "risk_context": "Medium Risk - Due to insider trading considerations linked to the husband's CEO role and the need for compliance with securities regulations. Enhanced due diligence is essential to verify the source of funds and ensure regulatory compliance.",
+      "next_actions": "\u2022 Initiate enhanced due diligence to verify the source of funds and compliance with insider trading laws.\\n\u2022 Develop a diversification strategy for the concentrated stock position.\\n\u2022 Coordinate with legal team to ensure compliance with trading window restrictions.\\n\u2022 Schedule a meeting with the estate planning team to align on client objectives.",
+      "timeline_expectation": "Extended - Due to the complexity and need for thorough compliance checks and coordination.",
+      "coordination_required": "Coordination with corporate counsel regarding trading restrictions and potential 10b5-1 plan; internal legal and compliance teams; estate planning advisors."
+    }
+  },
+  {
+    "application_id": "APP-2026-0314",
+    "client_name": "Global Impact Partners Foundation",
+    "client_type": "Institutional",
+    "requested_services": "Impact Investing and ESG",
+    "estimated_aum": 95000000,
+    "submission_date": "01/19/2026",
+    "description": "Private foundation focused on climate and social justice seeking $95M allocation to impact investment strategies. Requires detailed impact reporting aligned with UN Sustainable Development Goals. Board has approved investment but requires quarterly narrative reports on measurable outcomes in addition to financial performance. Foundation is evaluating three firms simultaneously \u2014 onboarding speed and reporting capabilities are key differentiators in their decision.",
+    "risk_level": "Medium",
+    "confidence": 0.8,
+    "brief_reasoning": "The client is a private foundation with a significant AUM, requiring enhanced due diligence due to potential complexity in beneficial ownership and source of funds. No immediate red flags, but the need for detailed impact reporting suggests a higher level of scrutiny.",
+    "detailed_analysis": {
+      "identity_verification": "Assessment against FinCEN 31 CFR 1010.230(b)(1) - identity verification requirements: No concerns identified; institutional client with clear documentation requirements.",
+      "source_of_funds": "Analysis against FATF Rec 10 - source of funds transparency and documentation: Source of funds appears consistent with client profile as a foundation, but detailed documentation should be verified.",
+      "beneficial_ownership": "Evaluation against FinCEN 31 CFR 1010.230(b)(1) - beneficial ownership (\u226525%) clarity: As a foundation, beneficial ownership is not applicable in the traditional sense, but transparency of board and decision-makers is required.",
+      "pep_status": "Assessment against FATF Rec 12 - Politically Exposed Person identification and enhanced DD requirements: No PEP status disclosed; verification needed to confirm absence of PEPs among board members.",
+      "jurisdiction_risk": "Analysis of offshore/high-risk jurisdiction involvement per FATF standards: No offshore or high-risk jurisdiction involvement indicated; focus is on impact investing and ESG.",
+      "documentation_gaps": "Identification of missing documentation required under CDD rule: Ensure comprehensive documentation of board members and decision-making processes.",
+      "behavioral_flags": "Red flags per SAR consideration standard (31 CFR 1023.320) - evasion, reluctance, inconsistencies: No behavioral red flags identified; client seeks detailed reporting and transparency.",
+      "recommended_actions": "Required compliance actions with regulatory basis: Conduct enhanced due diligence focusing on source of funds and board member verification (FinCEN CDD Rule and FATF Rec 10). Confirm absence of PEPs (FATF Rec 12)."
+    },
+    "onboarding_summary": {
+      "client_profile": "Global Impact Partners Foundation is a private institutional client focused on climate and social justice. The foundation has an estimated AUM of $95,000,000, sourced from philanthropic contributions and endowments. They are currently evaluating multiple firms to manage their impact investment strategies.",
+      "services_requested": "The client requires impact investing services with a focus on ESG criteria. They need detailed impact reporting aligned with UN Sustainable Development Goals, including quarterly narrative reports on measurable outcomes in addition to financial performance.",
+      "complexity_assessment": "Complex - The need for detailed, customized impact reporting and alignment with specific sustainable development goals increases the complexity of onboarding.",
+      "risk_context": "Medium Risk - Enhanced due diligence is necessary due to the complexity in beneficial ownership and source of funds. The requirement for detailed impact reporting suggests a higher level of scrutiny is needed.",
+      "next_actions": "\u2022 Initiate enhanced due diligence procedures for beneficial ownership verification\\n\u2022 Coordinate with the reporting team to develop a template for quarterly narrative reports\\n\u2022 Schedule a meeting with the client to discuss specific UN SDG alignment and reporting expectations\\n\u2022 Expedite internal processes to meet client's decision timeline",
+      "timeline_expectation": "Expedited - The client is evaluating multiple firms and has indicated that onboarding speed is a key differentiator.",
+      "coordination_required": "Coordination with the reporting team is necessary to ensure compliance with the client's detailed reporting requirements."
+    }
+  },
+  {
+    "application_id": "APP-2026-0315",
+    "client_name": "R. Ashford (via Introducer)",
+    "client_type": "High-Net-Worth Individual",
+    "requested_services": "Wealth Management",
+    "estimated_aum": 120000000,
+    "submission_date": "01/20/2026",
+    "description": "Individual client with no prior relationship with Crestview. Initial contact was made through an unaffiliated third-party introducer who is not a known contact of the firm. Source of wealth listed as 'private investments and real estate development' with no supporting documentation provided. Client is requesting that the account be opened in the name of an offshore trust rather than in their personal name. Has requested that all communications be routed through their advisor rather than directly to the client. Declined a standard introductory call with the relationship manager. No documentation has been submitted beyond the initial application form.",
+    "risk_level": "High",
+    "confidence": 0.9,
+    "brief_reasoning": "The application presents multiple red flags including lack of identity verification, unclear source of funds, use of offshore trust, and reluctance to engage directly, indicating high AML risk per FATF and FinCEN standards.",
+    "detailed_analysis": {
+      "identity_verification": "The client has not provided any documentation for identity verification, violating FinCEN 31 CFR 1010.230(b)(1) requirements.",
+      "source_of_funds": "The source of funds is vaguely described as 'private investments and real estate development' with no supporting documentation, failing FATF Rec 10 transparency requirements.",
+      "beneficial_ownership": "The use of an offshore trust without clear identification of beneficial owners contravenes FinCEN 31 CFR 1010.230(b)(1) guidelines on ownership transparency.",
+      "pep_status": "No information provided to indicate PEP status; however, the lack of direct engagement raises concerns per FATF Rec 12.",
+      "jurisdiction_risk": "The request to open an account in the name of an offshore trust suggests potential high-risk jurisdiction involvement, as per FATF standards.",
+      "documentation_gaps": "Significant documentation gaps exist, including lack of identity verification and source of funds documentation, violating CDD rules.",
+      "behavioral_flags": "Client's refusal for direct communication and reliance on an unaffiliated introducer are red flags under SAR consideration (31 CFR 1023.320).",
+      "recommended_actions": "Immediate enhanced due diligence is required, including verification of identity, source of funds documentation, and beneficial ownership clarity. Consider filing a SAR due to multiple red flags and lack of transparency, in accordance with BSA/AML requirements."
+    },
+    "onboarding_summary": {
+      "client_profile": "R. Ashford is a high-net-worth individual introduced by an unaffiliated third party. The client has no prior relationship with Crestview and cites private investments and real estate development as the source of wealth, though no documentation has been provided. The client prefers to operate through an offshore trust and communicate via their advisor.",
+      "services_requested": "The client is requesting comprehensive wealth management services with the account set up under an offshore trust. They require all communications to be routed through their advisor, adding complexity to the service delivery.",
+      "complexity_assessment": "Complex - Driven by the use of an offshore trust, lack of direct client engagement, and absence of supporting documentation for the source of wealth.",
+      "risk_context": "High Risk - Key compliance considerations include potential AML concerns due to unclear source of funds, use of an offshore trust, and the client's reluctance for direct engagement. These are in line with FATF and FinCEN high-risk indicators.",
+      "next_actions": "\u2022 Initiate enhanced due diligence process to verify identity and source of wealth\n\u2022 Request full documentation for source of wealth and trust details\n\u2022 Coordinate with the compliance team for a detailed AML risk assessment\n\u2022 Schedule a meeting with the client's advisor to clarify onboarding requirements and expectations\n\u2022 Prepare a report for the risk committee review",
+      "timeline_expectation": "Extended - Due to the high-risk nature and complexity of the case, anticipate a prolonged onboarding process.",
+      "coordination_required": "Coordination with the compliance department, risk committee, and the client's advisor is required."
+    }
+  }
+]
